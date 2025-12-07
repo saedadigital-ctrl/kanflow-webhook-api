@@ -1,0 +1,24 @@
+{
+  "name": "kanflow-webhook-api",
+  "version": "1.0.0",
+  "description": "Webhook API standalone para Kanflow CRM - Recebe leads do site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["webhook", "api", "crm", "leads"],
+  "author": "Manus AI",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
